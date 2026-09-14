@@ -1,100 +1,133 @@
-<h1 align="center">Hi, I'm Zain Tamer</h1>
+<div align="center">
 
-<h3 align="center">Machine Learning Engineer | Deep Learning | Computer Vision | Artificial Intelligence Researcher</h3>
+# Hi, I'm Zain Tamer 👋
 
-<p align="center">
- <a href="#about-me-">About</a> •
- <a href="#tech-stack-">Tech Stack</a> •
- <a href="#projects-">Projects</a> •
- <a href="#contact-me-">Contact</a>
-</p>
+### Computer Engineering Student · Software & ML Engineer · Research Enthusiast
 
-<br>
+I build reliable software and intelligent systems—from concurrent network applications and cloud-deployed APIs to reproducible ML pipelines and experimental AI research
 
-<h2 id="about-me-">About Me 👨‍💻</h2>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://zaintamer.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zaintamer)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaintamer10@gmail.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Zain3627)
 
-Aspiring Machine Learning and AI Engineer with a strong passion for deep learning, computer vision, and data-driven research. Highly motivated to design and develop intelligent systems that solve real-world problems through innovative algorithms and predictive modeling. Experienced in building end-to-end AI pipelines, performing exploratory data analysis, and deploying scalable ML solutions. Enthusiastic about continuous learning, research, and contributing to advancements in artificial intelligence and applied machine learning.
+</div>
 
 ---
 
-<h2 id="tech-stack-">🛠 Tech Stack</h2>
+## About me
 
-### 🧠 Artificial Intelligence & Data Science
+- 🎓 Computer Engineering student at **AASTMT**, graduating in **February 2027** with a **3.98/4.00 CGPA** and ranked **2nd in my class**
+- 🛠️ Interested in **software engineering, site reliability, distributed systems, MLOps, information retrieval, and applied AI**
+- ☁️ Experienced in taking projects from experimentation to deployment with **Python, FastAPI, Docker, AWS, Azure, PostgreSQL, CI/CD, and monitoring tools**
+- 🔬 Exploring research through controlled experiments, paper analysis, reproducibility, benchmarking, and scientific writing
+- 🧩 **Codeforces Specialist** and **ECPC 2026 Finalist** who enjoys algorithms, optimization, and debugging under pressure
+- 🤝 Competitive-programming coach and AWS Student Builder Group core-team member
 
-![Machine Learning](https://img.shields.io/badge/MACHINE%20LEARNING-007ACC?style=for-the-badge&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/DEEP%20LEARNING-purple?style=for-the-badge&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/COMPUTER%20VISION-green?style=for-the-badge&logoColor=white)
+## Technical toolbox
 
-<br>
+<div align="center">
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)
+### Languages
 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-77ACF1?style=for-the-badge&logo=Seaborn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-### 💻 Languages & Development
+### Backend, systems & data
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-Sockets%20%7C%20Multithreading-455A64?style=flat-square)
 
-### ☁️ Cloud, DevOps & Tools
+### Cloud, DevOps & MLOps
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-<!-- ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) -->
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+### AI, ML & research
 
-### 🛠️ Additional Tools
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+</div>
+
+## Featured engineering projects
+
+| Project | What I built | Engineering focus |
+|---|---|---|
+| **[Premier League Predictor](https://github.com/Zain3627/pl_predictor)** | An end-to-end prediction platform with scheduled evaluation and threshold-based retraining | Python, ZenML, MLflow, PostgreSQL, Docker, AWS EC2/ECR/S3, cron |
+| **[FPL Vision](https://github.com/Zain3627/Fantasy_Premier_League_Predictor)** | A deployed assistant processing live data for 700+ players across 20 teams | REST APIs, XGBoost, PostgreSQL, Docker, Azure App Service, GitHub Actions |
+| **[RAG Knowledge Base Chatbot](https://zaintamer.vercel.app/chat)** | A production-oriented question-answering service using hybrid semantic and lexical retrieval | FastAPI, LangChain, FAISS, BM25, Docker, AWS EC2, LangSmith tracing |
+| **[Facial Recognition System](https://github.com/Zain3627/Facial-Recognition-System)** | A real-time multi-face recognition application reaching 98% recognition accuracy | FaceNet, MediaPipe, vector embeddings, OpenCV, Docker |
+| **[LAN Chat Room](https://github.com/Zain3627/Chatroom)** | A concurrent client-server application supporting text, voice, and video for up to 10 users | Python, sockets, networking, multithreading |
+
+➡️ **[Explore the projects, demos, architecture, and results on my portfolio](https://zaintamer.vercel.app/projects)**
+
+## Research & experimentation
+
+I enjoy connecting theory with evidence: implementing ideas, designing controlled experiments, benchmarking alternatives, and documenting what succeeds, what fails, and why
+
+### 📚 [AI Research Notes & Paper Reproductions](https://github.com/Zain3627/ai-research-summary)
+
+A growing knowledge base covering influential work in machine learning, deep learning, NLP, computer vision, and LLMs, with structured analysis of methods, experimental setups, limitations, and selected reproductions
+
+### 🧠 [Data Augmentation & Hyperparameter Tuning for Image Classification](https://github.com/Zain3627/An-Experimental-Analysis-of-Data-Augmentation-and-Hyperparameter-Tuning-for-Image-Classification)
+
+Designed controlled experiments across multiple CNN architectures to isolate the effects of augmentation and optimization choices on convergence and generalization
+
+### ⚙️ [Quicksort vs. BFPRT for K-th Element Selection](https://github.com/Zain3627/quicksort-bfprt-kth-selection-analysis)
+
+Implemented deterministic and randomized selection approaches from scratch, benchmarked them across input sizes, and compared empirical runtime with theoretical complexity
+
+## Highlights
+
+| Achievement | Result |
+|---|---|
+| 🏆 **ECPC 2026** | Finalist after placing **22nd** in qualifications, improving from 37th in 2025 |
+| 🔵 **Codeforces** | **Specialist**, maximum rating **1448** |
+| 🥈 **HackerRank × CPClub AAST 2026** | **2nd place** |
+| ⚡ **IEEEXtreme 2024** | Top **2% in Egypt** and top **20% worldwide** among 8,000+ teams |
+| 📊 **Zindi Financial Inclusion Challenge** | **15th of 2,000+ participants** |
+
+## Beyond the code
+
+- **Competitive Programming Coach:** led 16+ algorithm sessions, coached 30+ students, prepared contest material, and helped organize HackerRank programming events
+- **AWS Student Builder Group Core Team:** helped deliver cloud workshops and guided 20+ students through AWS architecture, EC2, S3, RDS, IAM, scalability, fault tolerance, and high availability
+
+## GitHub at a glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Zain3627&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Zain's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zain3627&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Zain's most used languages" />
+
+</div>
 
 ---
 
-<h2 id="projects-">✨ Projects</h2>
+<div align="center">
 
-* **Computer Vision & Object Detection** – Developing real-time detection systems and image classification models.
-* **Deep Learning & Neural Networks** – Researching advanced architectures for predictive modeling.
-* **Applied Machine Learning & MLOps** – Building data-driven solutions and deploying models.
-* **Competitive Programming & Algorithms** – Solving algorithmic challenges and optimizing code performance.
+### Interested in software systems, reliable infrastructure, and research-driven engineering?
 
-*Check my repositories for detailed implementations.*
+**[Visit my portfolio](https://zaintamer.vercel.app/)** · **[Connect on LinkedIn](https://linkedin.com/in/zaintamer)** · **[Send me an email](mailto:zaintamer10@gmail.com)**
 
----
-
-<h2 id="contact-me-">📫 Contact Me</h2>
-
-<p align="center">
-<a href="https://linkedin.com/in/zaintamer">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:zaintamer10@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email">
-</a>
-<a href="https://kaggle.com/zaintamer">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle">
-</a>
-<a href="https://codeforces.com/profile/zain3627">
-  <img src="https://img.shields.io/badge/Codeforces-445f69?style=for-the-badge&logo=Codeforces&logoColor=white" alt="Codeforces">
-</a>
-</p>
-
----
-
+</div>
