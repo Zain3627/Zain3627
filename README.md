@@ -102,7 +102,7 @@ Implemented deterministic and randomized selection approaches from scratch, benc
 
 | Achievement | Result |
 |---|---|
-| 🏆 **ECPC 2026** | Finalist after placing **22nd** in qualifications, improving from 37th in 2025 |
+| 🏆 **ECPC 2026** | Finalist after placing **22nd** in qualifications |
 | 🔵 **Codeforces** | **Specialist**, maximum rating **1448** |
 | 🥈 **HackerRank × CPClub AAST 2026** | **2nd place** |
 | ⚡ **IEEEXtreme 2024** | Top **2% in Egypt** and top **20% worldwide** among 8,000+ teams |
@@ -113,12 +113,13 @@ Implemented deterministic and randomized selection approaches from scratch, benc
 - **Competitive Programming Coach:** led 16+ algorithm sessions, coached 30+ students, prepared contest material, and helped organize HackerRank programming events
 - **AWS Student Builder Group Core Team:** helped deliver cloud workshops and guided 20+ students through AWS architecture, EC2, S3, RDS, IAM, scalability, fault tolerance, and high availability
 
-## GitHub at a glance
+## Explore my GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Zain3627&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Zain's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zain3627&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Zain's most used languages" />
+[![Repositories](https://img.shields.io/badge/Repositories-Explore_the_code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zain3627?tab=repositories)
+[![Research](https://img.shields.io/badge/Research-Notes_%26_experiments-6F42C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zain3627/ai-research-summary)
+
 
 </div>
 
