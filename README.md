@@ -2,7 +2,7 @@
 
 # Hi, I'm Zain Tamer 👋
 
-### Computer Engineering Student · Software & ML Engineer · Research Enthusiast
+### Computer Engineering Student · Software & AI Engineer · Research Enthusiast
 
 I build reliable software and intelligent systems—from concurrent network applications and cloud-deployed APIs to reproducible ML pipelines and experimental AI research
 
