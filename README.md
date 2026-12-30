@@ -18,7 +18,7 @@ I enjoy taking AI systems from raw data to a product people can use, and I'm int
 - 🎓 Final-year Computer Engineering student at **AASTMT**, graduating in **January 2027** (GPA **3.98/4.00**, **2nd** in my class)
 - ⚽ Building a football analysis platform with a team of six, where I lead the player-scouting side
 - 📚 Publishing reviews of AI papers, from the original Transformer to recent work on Arabic LLMs
-- 🤝 Volunteering at my university as a competitive programming coach and machine learning workshop lead
+- 🤝 Coaching competitive programming and leading AWS machine learning workshops at my university
 - 💼 Open to **AI and machine learning** internships and graduate roles
 
 ## Featured projects
@@ -27,7 +27,7 @@ I enjoy taking AI systems from raw data to a product people can use, and I'm int
 |---|---|---|
 | **[AI Football Analysis Platform](https://github.com/Zain3627/Nova-solutions)** | Turns match video into opponent reports and player scouting. I lead the [scouting module](https://github.com/Zain3627/Statistics-module), from data pipelines covering 15 competitions to player similarity search | Python, computer vision, autoencoders, PostgreSQL, Next.js, TypeScript |
 | **[IVR Intent Classifier](https://github.com/Nour490-code/ai-aided-ivr-routing-companion)** | Routes customer messages to 27 intents with **99.8% test accuracy**. In a team of two, I built the model and its retraining pipeline | PyTorch, Transformers, ONNX, INT8 quantization |
-| **[RAG Chatbot](https://github.com/Zain3627/zain-chatbot)** | Answers questions from a knowledge base in English, Standard and Egyptian Arabic, and Franco-Arabic | LangChain, FAISS, BM25, FastAPI, Docker, LangSmith |
+| **[RAG Chatbot](https://github.com/Zain3627/zain-chatbot)** | Answers questions from a knowledge base using hybrid keyword and semantic search, in English, Standard and Egyptian Arabic, and Franco-Arabic | LangChain, FAISS, BM25, FastAPI, Docker, LangSmith |
 | **[Premier League Predictor](https://github.com/Zain3627/pl_predictor)** | Predicts match results, checks its accuracy weekly and retrains when it drops | ZenML, MLflow, PostgreSQL, Docker, AWS |
 | **[FPL Vision](https://github.com/Zain3627/Fantasy_Premier_League_Predictor)** | Recommends Fantasy Premier League players using data on 700+ players | XGBoost, PostgreSQL, Docker, Azure, GitHub Actions |
 | **[Facial Recognition System](https://github.com/Zain3627/Facial-Recognition-System)** | Recognizes multiple faces in real time, with **98% accuracy** on LFW | FaceNet, MediaPipe, Docker |
@@ -57,9 +57,10 @@ I enjoy taking AI systems from raw data to a product people can use, and I'm int
 
 ## Highlights
 
+- ☁️ **[AWS Certified Cloud Practitioner](https://www.credly.com/badges/c3a956f7-ab50-410b-a172-d6bd68658ffd/public_url) (CLF-C02)**, December 2026
 - 🏆 **ECPC 2026 finalist**, placing 22nd in the qualifications
 - 🥈 **2nd place** at HackerRank × CPClub AAST 2026
 - ⚡ **IEEEXtreme 18.0:** top 2% in Egypt and top 20% worldwide
-- 📊 **Zindi Financial Inclusion in Africa:** 15th of 2,000+
 - 🔵 **Codeforces Specialist**, with a maximum rating of 1448
+- 📊 **Zindi Financial Inclusion in Africa:** 15th of 2,000+ in a machine learning competition
 - 👨‍🏫 **24+ sessions and 30+ students** coached in competitive programming
